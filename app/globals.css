@@ -1,0 +1,6 @@
+/* Reset básico - archivo mínimo requerido por el framework */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
